@@ -3,9 +3,9 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Luiza &amp; Darius - Our Wedding Day</title>
+    <title>Darius &amp; Luiza - Our Wedding Day</title>
     <!-- Primary Meta -->
-    <meta name="description" content="Luiza &amp; Darius - Our Wedding Day. Join us in celebrating our special day filled with love, joy, and unforgettable moments.">
+    <meta name="description" content="Darius &amp; Luiza - Our Wedding Day. Join us in celebrating our special day filled with love, joy, and unforgettable moments.">
     <meta name="author" content="Author Name">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://marriage.madethemes.com/">
@@ -367,6 +367,12 @@
     <link rel="preload" href="_astro/fonts/29f0097ff48cec16.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="_astro/fonts/72be976c0be9feee.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="_astro/MainLayout.bkRlOtTh.css">
+    <style>
+      /* Gallery: wide photo spans two columns on large screens, height follows the square photo beside it */
+      @media (width>=64rem) {
+        #gallery .gallery-wide { grid-column: span 2; padding-bottom: 0; }
+      }
+    </style>
   </head>
   <body class="font-sans bg-ivory text-gray-800 leading-relaxed pt-20">
     <header class="fixed w-full top-0 z-50 bg-ivory/95 backdrop-blur-sm shadow-sm" x-data="{ open: false }">
@@ -423,7 +429,7 @@
       <section id="home" class="relative py-20 min-h-screen flex items-center justify-center overflow-hidden">
         <!-- Background -->
         <div class="absolute inset-0">
-          <img src="our_images/first.jpg" alt="Luiza and Darius" class="w-full h-full object-cover">
+          <img src="our_images/first.jpg" alt="Darius and Luiza" class="w-full h-full object-cover">
           <!-- Neutral dark overlay (no colour tint) to keep the white text readable -->
           <div class="absolute inset-0" style="background: rgba(0, 0, 0, 0.35)">
           </div>
@@ -435,7 +441,7 @@
             <div class="w-40 h-0.5 bg-linear-to-r from-transparent via-white to-transparent mx-auto my-8">
             </div>
           </div>
-          <h1 class="font-serif text-7xl md:text-8xl lg:text-9xl font-light mb-8 tracking-wide">Luiza &amp; Darius</h1>
+          <h1 class="font-serif text-7xl md:text-8xl lg:text-9xl font-light mb-8 tracking-wide">Darius &amp; Luiza</h1>
           <p class="text-xl md:text-2xl font-light tracking-[0.3em] mb-12">September 18, 2027</p>
           <!-- Countdown -->
           <div>
@@ -472,7 +478,7 @@
             </div>
           </div>
           <script>
-            (function(){const targetDate = "2027-09-18T15:00:00";
+            (function(){const targetDate = "2027-09-18T11:40:00+02:00";
 const countdownId = "countdown-lrrmiy5hx7";
 
   (function () {
@@ -528,7 +534,7 @@ const countdownId = "countdown-lrrmiy5hx7";
           <!-- How We Met: picture left, text right -->
           <div class="grid lg:grid-cols-2 gap-12 items-center mb-16">
             <div class="relative overflow-hidden aspect-[4/2.75] group">
-              <img src="our_images/recontre_2_edited.jpg" alt="Luiza and Darius when they met" loading="lazy" class="relative px-3 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+              <img src="our_images/recontre_3.jpg" alt="Darius and Luiza when they met" loading="lazy" class="relative px-3 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
               ><img src="img/frame2.png" alt="frame" loading="lazy" class="absolute inset-0 pointer-events-none">
             </div>
             <div class="flex flex-col">
@@ -536,14 +542,14 @@ const countdownId = "countdown-lrrmiy5hx7";
                   How We Met<img src="img/flower1.png" alt="flower" class="inline-flex ms-2 max-w-8" loading="lazy">
                 </h3>
                 <p class="text-gray-600 leading-relaxed text-lg">
-                  It was a rainy autumn evening in October 2019 at a cozy coffee shop in downtown Portland. Luiza was reading her favorite novel when Darius accidentally spilled his latte. What started as an embarrassing moment turned into hours of conversation and laughter.
+                  Darius and Luiza met in a classroom of the Politecnico di Torino in Italy. Darius was there for a one-week international exchange program, while Luiza was there for a double master's program. Darius couldn't help but notice Luiza's long and fabulous hair.
                 </p>
             </div>
           </div>
           <!-- The Proposal: text left, picture right (picture shown first on mobile) -->
           <div class="grid lg:grid-cols-2 gap-12 items-center">
             <div class="relative overflow-hidden aspect-[4/2.75] group lg:order-2">
-              <img src="our_images/proposal.jpg" alt="Luiza and Darius in the mountains" loading="lazy" class="relative px-3 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+              <img src="our_images/proposal.jpg" alt="Darius and Luiza in the mountains" loading="lazy" class="relative px-3 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
               ><img src="img/frame2.png" alt="frame" loading="lazy" class="absolute inset-0 pointer-events-none">
             </div>
             <div class="flex flex-col lg:order-1">
@@ -551,72 +557,8 @@ const countdownId = "countdown-lrrmiy5hx7";
                   The Proposal<img src="img/flower2.png" alt="flower 2" class="inline-flex ms-2 max-w-8" loading="lazy">
                 </h3>
                 <p class="text-gray-600 leading-relaxed text-lg">
-                  Two years later, Darius planned the perfect surprise. He took Luiza back to that same coffee shop where they first met. After a nostalgic walk through their favorite spots, he got down on one knee in the park where they had their first picnic. With the sunset painting the sky in shades of pink and gold, Luiza said yes through happy tears.
+                  After a breathtaking (literally) hike in the Dolomites, Darius proposed to Luiza at the top of Mount Sciliar. Luiza was expecting a proposal, but not while covered in sweat. The view was adequate for such an occasion though.
                 </p>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section id="journey" class="py-20 md:py-24 bg-ivory relative">
-        <!-- Decorative Flower -->
-        <img src="img/bottom-right-flower.png" alt="decorative flower" loading="lazy" class="absolute bottom-0 right-0 opacity-50 pointer-events-none">
-        <div class="max-w-7xl mx-auto px-4 relative">
-          <!-- Section Heading -->
-          <div class="mb-16 text-center ">
-            <h2 class="font-serif text-4xl md:text-5xl font-light text-botanical mb-6">Our Journey Together</h2>
-            <div class="w-40 h-0.5 bg-linear-to-r from-transparent via-sage to-transparent mx-auto mt-8">
-            </div>
-          </div>
-          <!-- Timeline -->
-          <div class="max-w-3xl mx-auto">
-            <div class="relative pl-12 space-y-12">
-              <!-- Vertical Line -->
-              <div class="absolute left-0 top-0 bottom-0 w-0.5 bg-linear-to-b from-sage to-mist">
-              </div>
-              <div class="relative">
-                <!-- Dot -->
-                <div class="absolute -left-[3.3rem] top-0 w-3.5 h-3.5 rounded-full bg-botanical border-4 border-ivory shadow-md">
-                </div>
-                <!-- Content -->
-                <div class="pl-2 md:pl-8">
-                  <span class="text-sage text-sm uppercase tracking-wider">October 2019</span>
-                  <h3 class="font-serif text-2xl font-semibold text-botanical mt-3 mb-1">First Meeting</h3>
-                  <p class="text-gray-600">A coffee shop encounter that changed everything</p>
-                </div>
-              </div>
-              <div class="relative">
-                <!-- Dot -->
-                <div class="absolute -left-[3.3rem] top-0 w-3.5 h-3.5 rounded-full bg-botanical border-4 border-ivory shadow-md">
-                </div>
-                <!-- Content -->
-                <div class="pl-2 md:pl-8">
-                  <span class="text-sage text-sm uppercase tracking-wider">February 2020</span>
-                  <h3 class="font-serif text-2xl font-semibold text-botanical mt-3 mb-1">First Adventure</h3>
-                  <p class="text-gray-600">Hiking the Pacific Crest Trail together</p>
-                </div>
-              </div>
-              <div class="relative">
-                <!-- Dot -->
-                <div class="absolute -left-[3.3rem] top-0 w-3.5 h-3.5 rounded-full bg-botanical border-4 border-ivory shadow-md">
-                </div>
-                <!-- Content -->
-                <div class="pl-2 md:pl-8">
-                  <span class="text-sage text-sm uppercase tracking-wider">November 2021</span>
-                  <h3 class="font-serif text-2xl font-semibold text-botanical mt-3 mb-1">The Proposal</h3>
-                  <p class="text-gray-600">Darius asked, Luiza said yes!</p>
-                </div>
-              </div>
-              <div class="relative">
-                <!-- Dot -->
-                <div class="absolute -left-[3.3rem] top-0 w-3.5 h-3.5 rounded-full bg-botanical border-4 border-ivory shadow-md">
-                </div>
-                <!-- Content -->
-                <div class="pl-2 md:pl-8">
-                  <span class="text-sage text-sm uppercase tracking-wider">September 2027</span>
-                  <h3 class="font-serif text-2xl font-semibold text-botanical mt-3 mb-1">Our Wedding Day</h3>
-                  <p class="text-gray-600">Beginning our forever together</p>
-                </div>
-              </div>
             </div>
           </div>
         </div>
@@ -628,16 +570,16 @@ const countdownId = "countdown-lrrmiy5hx7";
             <h2 class="font-serif text-4xl md:text-5xl font-light text-botanical mb-6">Wedding Details</h2>
             <div class="w-40 h-0.5 bg-linear-to-r from-transparent via-sage to-transparent mx-auto mt-8">
             </div>
-            <p class="text-gray-600 mt-6 max-w-2xl mx-auto">
+            <!-- <p class="text-gray-600 mt-6 max-w-2xl mx-auto">
               Join us for a day of celebration filled with love, laughter, and unforgettable memories
-            </p>
+            </p> -->
           </div>
           <!-- Wedding Cards -->
           <div class="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto mb-20">
             <div class="bg-white rounded-xl shadow-sm border border-mist overflow-hidden hover:shadow-2xl transition-all duration-300">
               <!-- Image -->
               <div class="relative overflow-hidden group">
-                <img src="img/hero.jpg" alt="Ixelles" loading="lazy" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
+                <img src="our_images/commune.jpg" alt="Ixelles town hall" loading="lazy" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
                 <div class="absolute inset-0 bg-linear-to-t from-dark/80 via-botanical/50 to-transparent">
                 </div>
                 <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
@@ -650,7 +592,6 @@ const countdownId = "countdown-lrrmiy5hx7";
                     </svg>
                     <h3 class="font-serif text-4xl font-semibold">Ceremony</h3>
                   </div>
-                  <p class="text-white/90 text-sm">Where two hearts become one</p>
                 </div>
               </div>
               <!-- Content -->
@@ -687,7 +628,7 @@ const countdownId = "countdown-lrrmiy5hx7";
                   </div>
                   <div>
                     <p class="text-xs uppercase tracking-wider text-sage font-semibold mb-1">Time</p>
-                    <p class="text-lg font-semibold text-botanical">4:00 PM</p>
+                    <p class="text-lg font-semibold text-botanical">11:30 - 12:20</p>
                     <p class="text-sm text-gray-500 mt-1">Please arrive 15 minutes early</p>
                   </div>
                 </div>
@@ -707,6 +648,7 @@ const countdownId = "countdown-lrrmiy5hx7";
                       Place Fernand Cocq
 1050 Ixelles, Brussels
                     </p>
+                    <p class="text-sm text-gray-500 mt-1">Entrance: Chaussée d&#39;Ixelles 189B, 1050 Ixelles</p>
                   </div>
                 </div>
                 <div class="flex items-start gap-4 pb-5 border-b last:border-0 border-mist">
@@ -720,34 +662,29 @@ const countdownId = "countdown-lrrmiy5hx7";
                   </div>
                   <div>
                     <p class="text-xs uppercase tracking-wider text-sage font-semibold mb-1">Duration</p>
-                    <p class="text-lg font-semibold text-botanical">45 minutes</p>
+                    <p class="text-lg font-semibold text-botanical">50 minutes</p>
                     <p class="text-sm text-gray-500 mt-1">Civil ceremony</p>
                   </div>
                 </div>
                 <div class="mt-8 flex gap-3">
-                  <a href="https://www.google.com/maps/search/?api=1&amp;query=Place+Fernand+Cocq,+1050+Ixelles" target="_blank" class="flex items-center py-3 px-6 bg-botanical text-white gap-2 rounded-lg hover:bg-botanical/90">
+                  <a href="https://maps.app.goo.gl/u5GTegCxHy6NfXey8" target="_blank" class="flex items-center py-3 px-6 bg-botanical text-white gap-2 rounded-lg hover:bg-botanical/90">
                   <svg width="1em" height="1em" class="w-5 h-5" data-icon="bi:map">
                     <symbol id="ai:bi:map" viewBox="0 0 16 16">
                       <path fill="currentColor" fill-rule="evenodd" d="M15.817.113A.5.5 0 0 1 16 .5v14a.5.5 0 0 1-.402.49l-5 1a.5.5 0 0 1-.196 0L5.5 15.01l-4.902.98A.5.5 0 0 1 0 15.5v-14a.5.5 0 0 1 .402-.49l5-1a.5.5 0 0 1 .196 0L10.5.99l4.902-.98a.5.5 0 0 1 .415.103M10 1.91l-4-.8v12.98l4 .8zm1 12.98l4-.8V1.11l-4 .8zm-6-.8V1.11l-4 .8v12.98z"/>
                     </symbol>
                     <use href="#ai:bi:map"></use>
                   </svg>
-                  Get Directions</a
-                  ><button @click="$dispatch('open-rundown')" class="flex items-center gap-2 border-2 border-botanical text-botanical px-6 py-3 rounded-lg hover:bg-botanical hover:text-white transition-all">
-                  <svg width="1em" height="1em" class="w-5 h-5" data-icon="bi:send">
-                    <symbol id="ai:bi:send" viewBox="0 0 16 16">
-                      <path fill="currentColor" d="M15.854.146a.5.5 0 0 1 .11.54l-5.819 14.547a.75.75 0 0 1-1.329.124l-3.178-4.995L.643 7.184a.75.75 0 0 1 .124-1.33L15.314.037a.5.5 0 0 1 .54.11ZM6.636 10.07l2.761 4.338L14.13 2.576zm6.787-8.201L1.591 6.602l4.339 2.76z"/>
-                    </symbol>
-                    <use href="#ai:bi:send"></use>
-                  </svg>
-                  Rundown</button>
+                  Google Maps</a
+                  >
                 </div>
               </div>
             </div>
             <div class="bg-white rounded-xl shadow-sm border border-mist overflow-hidden hover:shadow-2xl transition-all duration-300">
               <!-- Image -->
               <div class="relative overflow-hidden group">
-                <img src="img/ballroom.jpg" alt="Reception" loading="lazy" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
+                <div class="w-full h-64 bg-sage flex flex-col items-center pt-8 px-6 text-white text-center">
+                  <p class="font-serif text-5xl font-light">TBD</p>
+                </div>
                 <div class="absolute inset-0 bg-linear-to-t from-dark/80 via-botanical/50 to-transparent">
                 </div>
                 <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
@@ -758,9 +695,8 @@ const countdownId = "countdown-lrrmiy5hx7";
                       </symbol>
                       <use href="#ai:bi:stars"></use>
                     </svg>
-                    <h3 class="font-serif text-4xl font-semibold">Reception</h3>
+                    <h3 class="font-serif text-4xl font-semibold">Celebration</h3>
                   </div>
-                  <p class="text-white/90 text-sm">Celebrate with us in elegance</p>
                 </div>
               </div>
               <!-- Content -->
@@ -774,7 +710,7 @@ const countdownId = "countdown-lrrmiy5hx7";
                   <div>
                     <p class="text-xs uppercase tracking-wider text-sage font-semibold mb-1">Date</p>
                     <p class="text-lg font-semibold text-botanical">Saturday, September 18, 2027</p>
-                    <p class="text-sm text-gray-500 mt-1">Same evening celebration</p>
+                    <p class="text-sm text-gray-500 mt-1">Same day celebration</p>
                   </div>
                 </div>
                 <div class="flex items-start gap-4 pb-5 border-b last:border-0 border-mist">
@@ -785,8 +721,8 @@ const countdownId = "countdown-lrrmiy5hx7";
                   </div>
                   <div>
                     <p class="text-xs uppercase tracking-wider text-sage font-semibold mb-1">Time</p>
-                    <p class="text-lg font-semibold text-botanical">6:30 PM – 11:30 PM</p>
-                    <p class="text-sm text-gray-500 mt-1">Cocktail hour starts at 6:30 PM</p>
+                    <p class="text-lg font-semibold text-botanical">13:30 – 23:30</p>
+                    <p class="text-sm text-gray-500 mt-1">Cocktail hour starts at 18:30</p>
                   </div>
                 </div>
                 <div class="flex items-start gap-4 pb-5 border-b last:border-0 border-mist">
@@ -823,13 +759,6 @@ If outside Brussels, shuttles will be provided.
                     <p class="text-sm text-gray-500 mt-1">Dinner, dancing &amp; celebration</p>
                   </div>
                 </div>
-                <div class="mt-8 flex gap-3">
-                  <button @click="$dispatch('open-rundown')" class="flex items-center gap-2 border-2 border-botanical text-botanical px-6 py-3 rounded-lg hover:bg-botanical hover:text-white transition-all">
-                  <svg width="1em" height="1em" viewBox="0 0 16 16" class="w-5 h-5" data-icon="bi:send">
-                    <use href="#ai:bi:send"></use>
-                  </svg>
-                  Rundown</button>
-                </div>
               </div>
             </div>
           </div>
@@ -858,9 +787,7 @@ If outside Brussels, shuttles will be provided.
               <div class="space-y-6">
                 <div class="flex items-start gap-6">
                   <div class="bg-sage text-white rounded-full w-16 h-16 flex items-center justify-center font-semibold shadow-lg">
-                    3:45
-                    <br>
-                    <span class="text-xs">PM</span>
+                    15:45
                   </div>
                   <div class="bg-mist/30 p-5 rounded-lg flex-1">
                     <div class="flex items-center gap-2 mb-2">
@@ -880,9 +807,7 @@ If outside Brussels, shuttles will be provided.
                 </div>
                 <div class="flex items-start gap-6">
                   <div class="bg-sage text-white rounded-full w-16 h-16 flex items-center justify-center font-semibold shadow-lg">
-                    4:00
-                    <br>
-                    <span class="text-xs">PM</span>
+                    16:00
                   </div>
                   <div class="bg-mist/30 p-5 rounded-lg flex-1">
                     <div class="flex items-center gap-2 mb-2">
@@ -896,9 +821,7 @@ If outside Brussels, shuttles will be provided.
                 </div>
                 <div class="flex items-start gap-6">
                   <div class="bg-sage text-white rounded-full w-16 h-16 flex items-center justify-center font-semibold shadow-lg">
-                    4:45
-                    <br>
-                    <span class="text-xs">PM</span>
+                    16:45
                   </div>
                   <div class="bg-mist/30 p-5 rounded-lg flex-1">
                     <div class="flex items-center gap-2 mb-2">
@@ -918,9 +841,7 @@ If outside Brussels, shuttles will be provided.
                 </div>
                 <div class="flex items-start gap-6">
                   <div class="bg-sage text-white rounded-full w-16 h-16 flex items-center justify-center font-semibold shadow-lg">
-                    6:30
-                    <br>
-                    <span class="text-xs">PM</span>
+                    18:30
                   </div>
                   <div class="bg-mist/30 p-5 rounded-lg flex-1">
                     <div class="flex items-center gap-2 mb-2">
@@ -934,9 +855,7 @@ If outside Brussels, shuttles will be provided.
                 </div>
                 <div class="flex items-start gap-6">
                   <div class="bg-sage text-white rounded-full w-16 h-16 flex items-center justify-center font-semibold shadow-lg">
-                    7:30
-                    <br>
-                    <span class="text-xs">PM</span>
+                    19:30
                   </div>
                   <div class="bg-mist/30 p-5 rounded-lg flex-1">
                     <div class="flex items-center gap-2 mb-2">
@@ -956,9 +875,7 @@ If outside Brussels, shuttles will be provided.
                 </div>
                 <div class="flex items-start gap-6">
                   <div class="bg-sage text-white rounded-full w-16 h-16 flex items-center justify-center font-semibold shadow-lg">
-                    9:00
-                    <br>
-                    <span class="text-xs">PM</span>
+                    21:00
                   </div>
                   <div class="bg-mist/30 p-5 rounded-lg flex-1">
                     <div class="flex items-center gap-2 mb-2">
@@ -972,9 +889,7 @@ If outside Brussels, shuttles will be provided.
                 </div>
                 <div class="flex items-start gap-6">
                   <div class="bg-sage text-white rounded-full w-16 h-16 flex items-center justify-center font-semibold shadow-lg">
-                    11:30
-                    <br>
-                    <span class="text-xs">PM</span>
+                    23:30
                   </div>
                   <div class="bg-mist/30 p-5 rounded-lg flex-1">
                     <div class="flex items-center gap-2 mb-2">
@@ -1008,19 +923,19 @@ If outside Brussels, shuttles will be provided.
                 </svg>
                 <div>
                   <p class="font-semibold text-botanical mb-2 text-lg">Dress Code</p>
-                  <p class="text-sm text-gray-500">Garden Formal / Cocktail Attire, Elegant &amp; garden-inspired colors encouraged</p>
+                  <p class="text-sm text-gray-500">Formal attire is encouraged for the occasion.</p>
                 </div>
               </div>
               <div class="flex items-start gap-4 p-5 rounded-lg shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all bg-white">
-                <svg width="1em" height="1em" class="w-8 h-8 text-sage shrink-0" data-icon="bi:car-front-fill">
-                  <symbol id="ai:bi:car-front-fill" viewBox="0 0 16 16">
-                    <path fill="currentColor" d="M2.52 3.515A2.5 2.5 0 0 1 4.82 2h6.362c1 0 1.904.596 2.298 1.515l.792 1.848c.075.175.21.319.38.404c.5.25.855.715.965 1.262l.335 1.679q.05.242.049.49v.413c0 .814-.39 1.543-1 1.997V13.5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5v-1.338c-1.292.048-2.745.088-4 .088s-2.708-.04-4-.088V13.5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5v-1.892c-.61-.454-1-1.183-1-1.997v-.413a2.5 2.5 0 0 1 .049-.49l.335-1.68c.11-.546.465-1.012.964-1.261a.8.8 0 0 0 .381-.404l.792-1.848ZM3 10a1 1 0 1 0 0-2a1 1 0 0 0 0 2m10 0a1 1 0 1 0 0-2a1 1 0 0 0 0 2M6 8a1 1 0 0 0 0 2h4a1 1 0 1 0 0-2zM2.906 5.189a.51.51 0 0 0 .497.731c.91-.073 3.35-.17 4.597-.17s3.688.097 4.597.17a.51.51 0 0 0 .497-.731l-.956-1.913A.5.5 0 0 0 11.691 3H4.309a.5.5 0 0 0-.447.276L2.906 5.19Z"/>
+                <svg width="1em" height="1em" class="w-8 h-8 text-sage shrink-0" data-icon="bi:bus-front-fill">
+                  <symbol id="ai:bi:bus-front-fill" viewBox="0 0 16 16">
+                    <path fill="currentColor" d="M16 7a1 1 0 0 1-1 1v3.5c0 .818-.393 1.544-1 2v2a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5V14H5v1.5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5v-2a2.5 2.5 0 0 1-1-2V8a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1V2.64C1 1.452 1.845.408 3.064.268A44 44 0 0 1 8 0c2.1 0 3.792.136 4.936.268C14.155.408 15 1.452 15 2.64V4a1 1 0 0 1 1 1zM3.552 3.22A43 43 0 0 1 8 3c1.837 0 3.353.107 4.448.22a.5.5 0 0 0 .104-.994A44 44 0 0 0 8 2c-1.876 0-3.426.109-4.552.226a.5.5 0 1 0 .104.994M8 4c-1.876 0-3.426.109-4.552.226A.5.5 0 0 0 3 4.723v3.554a.5.5 0 0 0 .448.497C4.574 8.891 6.124 9 8 9s3.426-.109 4.552-.226A.5.5 0 0 0 13 8.277V4.723a.5.5 0 0 0-.448-.497A44 44 0 0 0 8 4m-3 7a1 1 0 1 0-2 0 1 1 0 0 0 2 0m8 0a1 1 0 1 0-2 0 1 1 0 0 0 2 0m-7 0a1 1 0 0 0 1 1h2a1 1 0 1 0 0-2H7a1 1 0 0 0-1 1"/>
                   </symbol>
-                  <use href="#ai:bi:car-front-fill"></use>
+                  <use href="#ai:bi:bus-front-fill"></use>
                 </svg>
                 <div>
-                  <p class="font-semibold text-botanical mb-2 text-lg">Parking</p>
-                  <p class="text-sm text-gray-500">Public transport recommended in Ixelles. Shuttles will be provided if the reception is outside Brussels.</p>
+                  <p class="font-semibold text-botanical mb-2 text-lg">Commute</p>
+                  <p class="text-sm text-gray-500">Public transport is recommended in Ixelles. Shuttles will be provided if the reception is outside Brussels, with return trips at different times of the evening and night.</p>
                 </div>
               </div>
               <div class="flex items-start gap-4 p-5 rounded-lg shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all bg-white">
@@ -1035,34 +950,7 @@ If outside Brussels, shuttles will be provided.
                 </svg>
                 <div>
                   <p class="font-semibold text-botanical mb-2 text-lg">Weather</p>
-                  <p class="text-sm text-gray-500">70–75°F expected, light jacket recommended</p>
-                </div>
-              </div>
-              <div class="flex items-start gap-4 p-5 rounded-lg shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all bg-white">
-                <svg width="1em" height="1em" class="w-8 h-8 text-sage shrink-0" data-icon="bi:people-fill">
-                  <symbol id="ai:bi:people-fill" viewBox="0 0 16 16">
-                    <path fill="currentColor" d="M7 14s-1 0-1-1s1-4 5-4s5 3 5 4s-1 1-1 1zm4-6a3 3 0 1 0 0-6a3 3 0 0 0 0 6m-5.784 6A2.24 2.24 0 0 1 5 13c0-1.355.68-2.75 1.936-3.72A6.3 6.3 0 0 0 5 9c-4 0-5 3-5 4s1 1 1 1zM4.5 8a2.5 2.5 0 1 0 0-5a2.5 2.5 0 0 0 0 5"/>
-                  </symbol>
-                  <use href="#ai:bi:people-fill"></use>
-                </svg>
-                <div>
-                  <p class="font-semibold text-botanical mb-2 text-lg">Plus Ones</p>
-                  <p class="text-sm text-gray-500">Please refer to your invitation</p>
-                </div>
-              </div>
-              <div class="flex items-start gap-4 p-5 rounded-lg shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all bg-white">
-                <svg width="1em" height="1em" class="w-8 h-8 text-sage shrink-0" data-icon="bi:camera-fill">
-                  <symbol id="ai:bi:camera-fill" viewBox="0 0 16 16">
-                    <g fill="currentColor">
-                      <path d="M10.5 8.5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 0 1 5 0"/
-                      ><path d="M2 4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-1.172a2 2 0 0 1-1.414-.586l-.828-.828A2 2 0 0 0 9.172 2H6.828a2 2 0 0 0-1.414.586l-.828.828A2 2 0 0 1 3.172 4zm.5 2a.5.5 0 1 1 0-1a.5.5 0 0 1 0 1m9 2.5a3.5 3.5 0 1 1-7 0a3.5 3.5 0 0 1 7 0"/>
-                    </g>
-                  </symbol>
-                  <use href="#ai:bi:camera-fill"></use>
-                </svg>
-                <div>
-                  <p class="font-semibold text-botanical mb-2 text-lg">Photography</p>
-                  <p class="text-sm text-gray-500">Unplugged ceremony, enjoy the moment</p>
+                  <p class="text-sm text-gray-500">Who knows lol, it's Belgium. We recommend checking the weather forecast one day before the event.Can</p>
                 </div>
               </div>
               <div class="flex items-start gap-4 p-5 rounded-lg shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all bg-white">
@@ -1073,20 +961,8 @@ If outside Brussels, shuttles will be provided.
                   <use href="#ai:bi:gift-fill"></use>
                 </svg>
                 <div>
-                  <p class="font-semibold text-botanical mb-2 text-lg">Gifts</p>
-                  <p class="text-sm text-gray-500">Your presence is enough</p>
-                </div>
-              </div>
-              <div class="flex items-start gap-4 p-5 rounded-lg shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all bg-white">
-                <svg width="1em" height="1em" class="w-8 h-8 text-sage shrink-0" data-icon="bi:reception-4">
-                  <symbol id="ai:bi:reception-4" viewBox="0 0 16 16">
-                    <path fill="currentColor" d="M0 11.5a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5zm4-3a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 .5.5v5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5zm4-3a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 .5.5v8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5zm4-3a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 .5.5v11a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5z"/>
-                  </symbol>
-                  <use href="#ai:bi:reception-4"></use>
-                </svg>
-                <div>
-                  <p class="font-semibold text-botanical mb-2 text-lg">WiFi Available</p>
-                  <p class="text-sm text-gray-500">Network: LuizaDarius2027 (password at venue)</p>
+                  <p class="font-semibold text-botanical mb-2 text-lg">Donations</p>
+                  <p class="text-sm text-gray-500">A non-mandatory contribution to support the event. Any amount is greatly appreciated. Our joint account is: BE63 7390 3001 2508</p>
                 </div>
               </div>
               <div class="flex items-start gap-4 p-5 rounded-lg shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all bg-white">
@@ -1129,62 +1005,26 @@ If outside Brussels, shuttles will be provided.
             </div>
           </div>
           <!-- Schedule List -->
+          <p class="text-center text-gray-600 mb-8">Saturday, September 18 - Wedding Day</p>
           <div class="max-w-4xl mx-auto space-y-6">
             <div class="bg-linear-to-br from-mist to-white border-l-4 border-botanical p-8 shadow-sm">
-              <h3 class="font-serif text-3xl font-semibold text-botanical mb-6">Friday, September 17</h3>
-              <div class>
-                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
-                  <div>
-                    <p class="font-semibold text-lg text-botanical">Welcome Dinner</p>
-                    <p class="text-gray-600 mt-1">Riverside Restaurant - Casual Attire</p>
-                  </div>
-                  <span class="font-serif text-2xl text-sage whitespace-nowrap">7:00 PM</span>
+              <h3 class="font-serif text-3xl font-semibold text-botanical mb-6">Ceremony</h3>
+              <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+                <div>
+                  <p class="font-semibold text-lg text-botanical">Morning</p>
+                  <p class="text-gray-600 mt-1">Commune d&#39;Ixelles (entrance: Chaussée d&#39;Ixelles 189B)</p>
                 </div>
+                <span class="font-serif text-2xl text-sage whitespace-nowrap">11:30</span>
               </div>
             </div>
             <div class="bg-linear-to-br from-mist to-white border-l-4 border-botanical p-8 shadow-sm">
-              <h3 class="font-serif text-3xl font-semibold text-botanical mb-6">Saturday, September 18 - Wedding Day</h3>
-              <div class="space-y-6">
-                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
-                  <div>
-                    <p class="font-semibold text-lg text-botanical">Ceremony</p>
-                    <p class="text-gray-600 mt-1">Commune d&#39;Ixelles</p>
-                  </div>
-                  <span class="font-serif text-2xl text-sage whitespace-nowrap">4:00 PM</span>
+              <h3 class="font-serif text-3xl font-semibold text-botanical mb-6">Celebration</h3>
+              <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+                <div>
+                  <p class="font-semibold text-lg text-botanical">Afternoon &amp; Evening</p>
+                  <p class="text-gray-600 mt-1">Venue to be announced</p>
                 </div>
-                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
-                  <div>
-                    <p class="font-semibold text-lg text-botanical">Cocktail Hour</p>
-                    <p class="text-gray-600 mt-1">Garden Terrace</p>
-                  </div>
-                  <span class="font-serif text-2xl text-sage whitespace-nowrap">5:00 PM</span>
-                </div>
-                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
-                  <div>
-                    <p class="font-semibold text-lg text-botanical">Reception &amp; Dinner</p>
-                    <p class="text-gray-600 mt-1">Venue to be announced</p>
-                  </div>
-                  <span class="font-serif text-2xl text-sage whitespace-nowrap">6:30 PM</span>
-                </div>
-                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
-                  <div>
-                    <p class="font-semibold text-lg text-botanical">Dancing &amp; Celebration</p>
-                    <p class="text-gray-600 mt-1">Party all night!</p>
-                  </div>
-                  <span class="font-serif text-2xl text-sage whitespace-nowrap">8:30 PM</span>
-                </div>
-              </div>
-            </div>
-            <div class="bg-linear-to-br from-mist to-white border-l-4 border-botanical p-8 shadow-sm">
-              <h3 class="font-serif text-3xl font-semibold text-botanical mb-6">Sunday, September 19</h3>
-              <div class>
-                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
-                  <div>
-                    <p class="font-semibold text-lg text-botanical">Farewell Brunch</p>
-                    <p class="text-gray-600 mt-1">Garden Café - Casual Attire</p>
-                  </div>
-                  <span class="font-serif text-2xl text-sage whitespace-nowrap">10:00 AM</span>
-                </div>
+                <span class="font-serif text-2xl text-sage whitespace-nowrap">13:30</span>
               </div>
             </div>
           </div>
@@ -1194,43 +1034,34 @@ If outside Brussels, shuttles will be provided.
         <div class="max-w-7xl mx-auto px-4">
           <!-- Heading -->
           <div class="mb-16 text-center ">
-            <h2 class="font-serif text-4xl md:text-5xl font-light text-botanical mb-6">Engagement Photos</h2>
+            <h2 class="font-serif text-4xl md:text-5xl font-light text-botanical mb-6">Gallery</h2>
             <div class="w-40 h-0.5 bg-linear-to-r from-transparent via-sage to-transparent mx-auto mt-8">
             </div>
+            <p class="text-gray-600 mt-6 max-w-2xl mx-auto">
+              Wedding pictures will be made available here after the event. In the meantime, here are some photos of us...
+            </p>
           </div>
           <!-- Gallery Grid -->
-          <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-5xl mx-auto">
             <div class="relative pb-[100%] overflow-hidden group">
-              <a href="img/gallery1.jpg" class="glightbox"
-              ><img src="img/gallery1.jpg" alt="Engagement Photo 1" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy"></a>
+              <a href="our_images/christmas.jpg" class="glightbox"
+              ><img src="our_images/christmas.jpg" alt="Darius and Luiza at Christmas" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy"></a>
             </div>
             <div class="relative pb-[100%] overflow-hidden group">
-              <a href="img/gallery2.jpg" class="glightbox"
-              ><img src="img/gallery2.jpg" alt="Engagement Photo 2" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy"></a>
+              <a href="our_images/cs2.jpg" class="glightbox"
+              ><img src="our_images/cs2.jpg" alt="Darius and Luiza" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy"></a>
             </div>
             <div class="relative pb-[100%] overflow-hidden group">
-              <a href="img/gallery3.jpg" class="glightbox"
-              ><img src="img/gallery3.jpg" alt="Engagement Photo 3" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy"></a>
+              <a href="our_images/amsterdam.jpg" class="glightbox"
+              ><img src="our_images/amsterdam.jpg" alt="Darius and Luiza in Amsterdam" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy"></a>
+            </div>
+            <div class="relative pb-[100%] overflow-hidden group gallery-wide">
+              <a href="our_images/balancoire.jpg" class="glightbox"
+              ><img src="our_images/balancoire.jpg" alt="Darius and Luiza on a swing" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy"></a>
             </div>
             <div class="relative pb-[100%] overflow-hidden group">
-              <a href="img/gallery4.jpg" class="glightbox"
-              ><img src="img/gallery4.jpg" alt="Engagement Photo 4" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy"></a>
-            </div>
-            <div class="relative pb-[100%] overflow-hidden group">
-              <a href="img/gallery5.jpg" class="glightbox"
-              ><img src="img/gallery5.jpg" alt="Engagement Photo 5" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy"></a>
-            </div>
-            <div class="relative pb-[100%] overflow-hidden group">
-              <a href="img/gallery6.jpg" class="glightbox"
-              ><img src="img/gallery6.jpg" alt="Engagement Photo 6" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy"></a>
-            </div>
-            <div class="relative pb-[100%] overflow-hidden group">
-              <a href="img/gallery7.jpg" class="glightbox"
-              ><img src="img/gallery7.jpg" alt="Engagement Photo 7" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy"></a>
-            </div>
-            <div class="relative pb-[100%] overflow-hidden group">
-              <a href="img/gallery8.jpg" class="glightbox"
-              ><img src="img/gallery8.jpg" alt="Engagement Photo 8" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy"></a>
+              <a href="our_images/belgian_luiza.jpg" class="glightbox"
+              ><img src="our_images/belgian_luiza.jpg" alt="Luiza in Belgium" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy"></a>
             </div>
           </div>
         </div>
@@ -1277,7 +1108,7 @@ If outside Brussels, shuttles will be provided.
               </button>
               <div x-show="open === 1" x-transition class="px-8 pb-6">
                 <p class="text-gray-600 leading-relaxed">
-                  The dress code is Garden Formal / Cocktail Attire. Think elegant and sophisticated with a garden party vibe. Ladies: cocktail dresses, midi dresses, or elegant jumpsuits. Gentlemen: suits or dress shirts with slacks. Since we&#39;re outdoors for the ceremony, we recommend avoiding stiletto heels!
+                  Formal attire is encouraged for the occasion. Don't be more beautiful than the bride (mission impossible anyway).  
                 </p>
               </div>
             </div>
@@ -1290,7 +1121,7 @@ If outside Brussels, shuttles will be provided.
               </button>
               <div x-show="open === 2" x-transition class="px-8 pb-6">
                 <p class="text-gray-600 leading-relaxed">
-                  We love your little ones, but we&#39;ve decided to make our wedding an adults-only celebration. We hope this gives you a chance to enjoy a night off and celebrate with us! Children in the wedding party are of course welcome.
+                  Yes, children are welcome to attend the wedding.
                 </p>
               </div>
             </div>
@@ -1303,7 +1134,7 @@ If outside Brussels, shuttles will be provided.
               </button>
               <div x-show="open === 3" x-transition class="px-8 pb-6">
                 <p class="text-gray-600 leading-relaxed">
-                  Due to limited venue capacity, we&#39;re only able to accommodate those guests formally invited on your wedding invitation. If your invitation includes a plus-one, their name will be indicated. If you have questions, please reach out to us directly.
+                  Your invitation should normally already include your plus-one and children. If you think we've missed someone, please let us know by contacting us directly.
                 </p>
               </div>
             </div>
@@ -1316,7 +1147,7 @@ If outside Brussels, shuttles will be provided.
               </button>
               <div x-show="open === 4" x-transition class="px-8 pb-6">
                 <p class="text-gray-600 leading-relaxed">
-                  Parking around Place Fernand Cocq is limited, so we recommend public transport, taxis or carpooling to get to the ceremony. If the reception is outside Brussels, shuttles will be provided.
+                  There are options around Place Fernand Cocq, usually paid. Parking Tulipe is close to the commune and offers one free hour. We recommend however using public transport as the traffic in Ixelles is never pleasant (and neither is your car for the people of Brussels 😛). If the celebration takes place outside Brussels, shuttles will be provided from the ceremony venue to the reception, and return trips will be available on several occasions during the evening and night.
                 </p>
               </div>
             </div>
@@ -1329,7 +1160,7 @@ If outside Brussels, shuttles will be provided.
               </button>
               <div x-show="open === 5" x-transition class="px-8 pb-6">
                 <p class="text-gray-600 leading-relaxed">
-                  Brussels in mid-September is usually mild, with daytime temperatures around 15–21°C. Showers are always possible, so we recommend bringing a light jacket and an umbrella for the evening.
+                  Brussels in mid-September is usually mild, with daytime temperatures around 15–21°C. Showers are always possible, so we recommend checking <a href="https://www.meteo.be/fr/bruxelles" target="_blank" rel="noopener" class="text-botanical" style="text-decoration: underline;">the weather forecast</a> one day before the event. You might need to bring a light jacket and an umbrella.
                 </p>
               </div>
             </div>
@@ -1382,7 +1213,7 @@ If outside Brussels, shuttles will be provided.
         <div class="max-w-7xl mx-auto relative px-4">
           <!-- Heading -->
           <div class="mb-16 text-center ">
-            <h2 class="font-serif text-4xl md:text-5xl font-light text-botanical mb-6">Get In Touch</h2>
+            <h2 class="font-serif text-4xl md:text-5xl font-light text-botanical mb-6">Get in Touch</h2>
             <div class="w-40 h-0.5 bg-linear-to-r from-transparent via-sage to-transparent mx-auto mt-8">
             </div>
             <p class="text-gray-600 mt-6 max-w-2xl mx-auto">
@@ -1390,7 +1221,7 @@ If outside Brussels, shuttles will be provided.
             </p>
           </div>
           <!-- Contact Cards -->
-          <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-8 mb-16">
+          <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-8">
             <div class="bg-white p-10 shadow-lg border border-mist text-center">
               <!-- Photo: replace this placeholder with <img src="our_images/..." alt="Darius Couchard" class="w-full h-full object-cover"> -->
               <div class="size-24 rounded-full overflow-hidden mx-auto mb-6 bg-sage/10 flex items-center justify-center">
@@ -1418,9 +1249,8 @@ If outside Brussels, shuttles will be provided.
               </p>
             </div>
             <div class="bg-white p-10 shadow-lg border border-mist text-center">
-              <!-- Photo: replace this placeholder with <img src="our_images/..." alt="Luiza Shai" class="w-full h-full object-cover"> -->
               <div class="size-24 rounded-full overflow-hidden mx-auto mb-6 bg-sage/10 flex items-center justify-center">
-                <span class="font-serif text-4xl text-botanical">L</span>
+                <img src="our_images/luiza.jpg" alt="Luiza Shai" class="w-full h-full object-cover">
               </div>
               <h3 class="text-2xl font-semibold mb-1">Luiza Shai</h3>
               <p class="font-serif text-botanical mb-4">The Bride</p>
@@ -1431,37 +1261,8 @@ If outside Brussels, shuttles will be provided.
               <p class="text-gray-600 flex items-center justify-center gap-2">
                 <svg width="1em" height="1em" viewBox="0 0 16 16" class="text-sage" data-icon="bi:telephone"><use href="#ai:bi:telephone"></use></svg>
                 <a href="tel:+393490032761">+39 349 003 27 61</a>
-              </p>R
+              </p>
             </div>
-          </div>
-          <!-- Social -->
-          <div class="text-center">
-            <p class="text-lg mb-6 text-botanical font-medium">Follow our journey on social media</p>
-            <div class="flex justify-center gap-6 mb-6">
-              <a href="#" aria-label="Instagram" class="text-sage hover:text-botanical transition-colors duration-300 text-3xl">
-              <svg width="1em" height="1em" data-icon="bi:instagram">
-                <symbol id="ai:bi:instagram" viewBox="0 0 16 16">
-                  <path fill="currentColor" d="M8 0C5.829 0 5.556.01 4.703.048C3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7C.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297c.04.852.174 1.433.372 1.942c.205.526.478.972.923 1.417c.444.445.89.719 1.416.923c.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417c.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046c.78.035 1.204.166 1.486.275c.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485c.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598c-.28.11-.704.24-1.485.276c-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598a2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485c-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486c.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276c.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92a.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217a4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334a2.667 2.667 0 0 1 0-5.334"/>
-                </symbol>
-                <use href="#ai:bi:instagram"></use>
-              </svg>
-              </a><a href="#" aria-label="Facebook" class="text-sage hover:text-botanical transition-colors duration-300 text-3xl">
-              <svg width="1em" height="1em" data-icon="bi:facebook">
-                <symbol id="ai:bi:facebook" viewBox="0 0 16 16">
-                  <path fill="currentColor" d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131c.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
-                </symbol>
-                <use href="#ai:bi:facebook"></use>
-              </svg>
-              </a><a href="#" aria-label="Pinterest" class="text-sage hover:text-botanical transition-colors duration-300 text-3xl">
-              <svg width="1em" height="1em" data-icon="bi:pinterest">
-                <symbol id="ai:bi:pinterest" viewBox="0 0 16 16">
-                  <path fill="currentColor" d="M8 0a8 8 0 0 0-2.915 15.452c-.07-.633-.134-1.606.027-2.297c.146-.625.938-3.977.938-3.977s-.239-.479-.239-1.187c0-1.113.645-1.943 1.448-1.943c.682 0 1.012.512 1.012 1.127c0 .686-.437 1.712-.663 2.663c-.188.796.4 1.446 1.185 1.446c1.422 0 2.515-1.5 2.515-3.664c0-1.915-1.377-3.254-3.342-3.254c-2.276 0-3.612 1.707-3.612 3.471c0 .688.265 1.425.595 1.826a.24.24 0 0 1 .056.23c-.061.252-.196.796-.222.907c-.035.146-.116.177-.268.107c-1-.465-1.624-1.926-1.624-3.1c0-2.523 1.834-4.84 5.286-4.84c2.775 0 4.932 1.977 4.932 4.62c0 2.757-1.739 4.976-4.151 4.976c-.811 0-1.573-.421-1.834-.919l-.498 1.902c-.181.695-.669 1.566-.995 2.097A8 8 0 1 0 8 0"/>
-                </symbol>
-                <use href="#ai:bi:pinterest"></use>
-              </svg>
-              </a>
-            </div>
-            <p class="font-serif text-xl text-botanical">#LuizaAndDariusForever</p>
           </div>
         </div>
       </section>
@@ -1472,7 +1273,7 @@ If outside Brussels, shuttles will be provided.
       </div>
       <div class="relative max-w-7xl mx-auto px-4 text-center">
         <!-- Footer Navigation -->
-        <div class="flex justify-center gap-6 mb-8 flex-wrap items-center">
+        <div class="flex justify-center gap-6 flex-wrap items-center">
           <a href="#home" class="hover:text-yellow-400 transition-colors text-sm uppercase tracking-wider">Home</a
           ><span class="opacity-50">•</span
           ><a href="#story" class="hover:text-yellow-400 transition-colors text-sm uppercase tracking-wider">Story</a
@@ -1480,16 +1281,6 @@ If outside Brussels, shuttles will be provided.
           ><a href="#details" class="hover:text-yellow-400 transition-colors text-sm uppercase tracking-wider">Details</a
           ><span class="opacity-50">•</span
           ><a href="#rsvp" class="hover:text-yellow-400 transition-colors text-sm uppercase tracking-wider">RSVP</a>
-        </div>
-        <!-- Bottom -->
-        <div class="border-t border-white/20 pt-8">
-          <p class="text-sm opacity-75 mb-3 flex items-center justify-center gap-2">
-            <span>Made with  for our special day</span>
-            <svg width="1em" height="1em" viewBox="0 0 16 16" class="w-4 h-4 text-sage" data-icon="bi:heart-fill">
-              <use href="#ai:bi:heart-fill"></use>
-            </svg>
-          </p>
-          <p class="text-xs opacity-60 mt-2">© 2027 Luiza &amp; Darius. All rights reserved.</p>
         </div>
       </div>
     </footer>
